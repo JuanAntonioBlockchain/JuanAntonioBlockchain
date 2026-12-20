@@ -83,7 +83,7 @@ class JuanAntonio:
 
 ---
 
-### 🌿 [Gestor Ambiental Natural](https://gestorambientalnatural.com/)
+### <img src="https://raw.githubusercontent.com/JuanAntonioBlockchain/JuanAntonioBlockchain/main/favicon-gestor.png" width="28" height="28" align="absmiddle" alt="" /> [Gestor Ambiental Natural](https://gestorambientalnatural.com/)
 
 **ES:** Mi web profesional de consultoría, gestión, auditoría y educación ambiental: sistemas de gestión (ISO 9001, ISO 14001, ISO 45001), huella de carbono, educación ambiental y bioconstrucción.
 
