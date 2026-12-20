@@ -4,9 +4,14 @@
 
 ### Técnico de Desarrollo de aplicaciones Informáticas y SYS Admin Service Now. Desarrollador Web Full Stack · Python · Django · React · Automatización con IA
 
+#  Hi, I'm Juan Antonio Barriga
+### IT Application Development Technician and ServiceNow SysAdmin
+### Full Stack Web Developer · Python · Django · React · AI Automation
+
+
 ![Disponible](https://img.shields.io/badge/💼_Disponible_para_proyectos_freelance-2ea44f?style=for-the-badge)
 ![Ubicación](https://img.shields.io/badge/📍_Madrid,_España-0078d4?style=for-the-badge)
-![Idioma](https://img.shields.io/badge/🌐_Español-e8590c?style=for-the-badge)
+![Idioma](https://img.shields.io/badge/🌐_Español_·_English-e8590c?style=for-the-badge)
 
 </div>
 
@@ -14,6 +19,7 @@
 
 ##  Sobre mí
 
+I'm an **IT Application Development Technician** and a **ServiceNow system administrator**. I combine enterprise platform administration with Full Stack web development, and I'm currently training in Python, Django and AI automation.
 
 Soy **Técnico en Desarrollo de Aplicaciones Informáticas** y **administrador de sistemas en ServiceNow**. Combino la administración de plataformas empresariales con el desarrollo web Full Stack, y me estoy formando en Python, Django y automatización con IA.
 
