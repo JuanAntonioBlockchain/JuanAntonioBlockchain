@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Juan%20Antonio%20Barriga&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20ServiceNow%20SysAdmin&descSize=18&descAlignY=60" alt="Juan Antonio Barriga" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=760&lines=Python+%C2%B7+Django+%C2%B7+React;ServiceNow+System+Administrator;Automatizaci%C3%B3n+con+IA+%C2%B7+AI+Automation;_Disponible+para+proyectos+freelance+%C2%B7+Open+to+freelance+work" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=900&lines=Python+%C2%B7+Django+%C2%B7+React;ServiceNow+System+Administrator;Automatizaci%C3%B3n+con+IA+%C2%B7+AI+Automation;Disponible+para+freelance+%C2%B7+Open+to+freelance+work" alt="Typing animation" />
 
 <br/>
 
