@@ -97,7 +97,7 @@ class JuanAntonio:
 
 ##  Aprendiendo · Currently learning
 
-- 🎓 Máster en Desarrollo Web Full Stack con IA
+- 🎓 Máster en Desarrollo Web Full Stack con Conquer Blocks
 - 🌱 Django y aplicaciones completas
 - 🤖 Agentes de IA y automatizaciones
 
