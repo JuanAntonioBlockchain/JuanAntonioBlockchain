@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Juan%20Antonio%20Barriga&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20ServiceNow%20SysAdmin&descSize=18&descAlignY=60" alt="Juan Antonio Barriga" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B7E4C7&height=230&section=header&text=Juan%20Antonio%20Barriga&fontSize=46&fontColor=1B4332&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20ServiceNow%20SysAdmin&descSize=18&descAlignY=60" alt="Juan Antonio Barriga" />
+
+<a href="https://gestorambientalnatural.com/"><img src="https://gestorambientalnatural.com/storage/2023/08/cropped-cropped-logo-gestor-1.jpg" alt="Gestor Ambiental Natural" width="260" /></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=900&lines=Python+%C2%B7+Django+%C2%B7+React;ServiceNow+System+Administrator;Automatizaci%C3%B3n+con+IA+%C2%B7+AI+Automation;Disponible+para+freelance+%C2%B7+Open+to+freelance+work" alt="Typing animation" />
 
 <br/>
 
 ![Disponible](https://img.shields.io/badge/💼_Disponible_/_Available_for_freelance-2ea44f?style=for-the-badge)
-![Ubicación](https://img.shields.io/badge/📍_Madrid_·_Toledo-0078d4?style=for-the-badge)
-![Idiomas](https://img.shields.io/badge/🌐_Español_·_English-e8590c?style=for-the-badge)
+![Ubicación](https://img.shields.io/badge/📍_Madrid_·_Toledo-2D6A4F?style=for-the-badge)
+![Idiomas](https://img.shields.io/badge/🌐_Español_·_English-40916C?style=for-the-badge)
 
 </div>
 
@@ -81,6 +83,16 @@ class JuanAntonio:
 
 ---
 
+### 🌿 [Gestor Ambiental Natural](https://gestorambientalnatural.com/)
+
+**ES:** Mi web profesional de consultoría, gestión, auditoría y educación ambiental: sistemas de gestión (ISO 9001, ISO 14001, ISO 45001), huella de carbono, educación ambiental y bioconstrucción.
+
+**EN:** My professional website for environmental consulting, management, auditing and education: management systems (ISO 9001, ISO 14001, ISO 45001), carbon footprint, environmental education and bioconstruction.
+
+`ISO 14001` `ISO 9001` `ESG` `Huella de carbono` `Bioconstrucción`
+
+---
+
 ## 🌱 Aprendiendo · Currently learning
 
 - 🎓 Máster en Desarrollo Web Full Stack con IA
@@ -109,6 +121,6 @@ class JuanAntonio:
 *Cuéntame qué necesitas y te respondo con una propuesta.*
 *Tell me what you need and I'll get back to you with a proposal.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B7E4C7&height=120&section=footer" alt="" />
 
 </div>
