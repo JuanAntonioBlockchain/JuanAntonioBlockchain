@@ -71,9 +71,11 @@ class JuanAntonio:
 
 ---
 
-## 📂 Proyecto destacado · Featured project
+## 📂 Proyectos destacados · Featured projects
 
-### 🍽️ [Sistema de Facturación para Restaurante](https://github.com/JuanAntonioBlockchain/Repositorio-Factura-Restaurante-Python-Solid-ORM)
+<a href="https://github.com/JuanAntonioBlockchain/Repositorio-Factura-Restaurante-Python-Solid-ORM"><img src="https://raw.githubusercontent.com/JuanAntonioBlockchain/JuanAntonioBlockchain/main/banner-restaurante.png" alt="Sistema de Facturación para Restaurante" width="100%" /></a>
+
+[![Estrellas](https://img.shields.io/github/stars/JuanAntonioBlockchain/Repositorio-Factura-Restaurante-Python-Solid-ORM?style=social)](https://github.com/JuanAntonioBlockchain/Repositorio-Factura-Restaurante-Python-Solid-ORM)
 
 **ES:** Aplicación en Python con SQLAlchemy y MySQL que gestiona productos, pedidos, descuentos y facturas, y genera reportes en PDF. Código organizado según los principios SOLID.
 
@@ -83,7 +85,7 @@ class JuanAntonio:
 
 ---
 
-### <img src="https://raw.githubusercontent.com/JuanAntonioBlockchain/JuanAntonioBlockchain/main/favicon-gestor.png" width="28" height="28" align="absmiddle" alt="" /> [Gestor Ambiental Natural](https://gestorambientalnatural.com/)
+<a href="https://gestorambientalnatural.com/"><img src="https://raw.githubusercontent.com/JuanAntonioBlockchain/JuanAntonioBlockchain/main/banner-web.png" alt="Gestor Ambiental Natural" width="100%" /></a>
 
 **ES:** Mi web profesional de consultoría, gestión, auditoría y educación ambiental: sistemas de gestión (ISO 9001, ISO 14001, ISO 45001), huella de carbono, educación ambiental y bioconstrucción.
 
@@ -112,14 +114,16 @@ class JuanAntonio:
 
 ## 📫 Hablemos · Let's talk
 
+> ### 📩 ¿Tienes un proyecto? Presupuesto sin compromiso
+> **ES:** Cuéntame qué necesitas, ya sea una web, una aplicación, una automatización o un proyecto de gestión ambiental, y te respondo con una propuesta.
+>
+> **EN:** Tell me what you need, whether it's a website, an application, an automation or an environmental management project, and I'll get back to you with a proposal.
+
 <div align="center">
 
 [![Correo](https://img.shields.io/badge/📧_Escríbeme_/_Email_me-D14836?style=for-the-badge)](mailto:gestorambientalnatural@gmail.com)
 [![Web](https://img.shields.io/badge/🌿_gestorambientalnatural.com-2ea44f?style=for-the-badge)](https://gestorambientalnatural.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-antonio-barriga-rodr%C3%ADguez-91a380132/)
-
-*Cuéntame qué necesitas y te respondo con una propuesta.*
-*Tell me what you need and I'll get back to you with a proposal.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=B7E4C7&height=120&section=footer" alt="" />
 
