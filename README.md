@@ -16,7 +16,7 @@
 
 ---
 
-## 🧑‍💻 `whoami`
+## <img src="https://raw.githubusercontent.com/JuanAntonioBlockchain/JuanAntonioBlockchain/main/logo-gestor.png" width="34" height="34" align="absmiddle" alt="" /> `whoami`
 
 ```python
 class JuanAntonio:
@@ -37,7 +37,7 @@ class JuanAntonio:
 
 ---
 
-## 💼 Servicios · Services
+##  Servicios · Services
 
 | | Servicio / Service | Qué incluye / What you get |
 |---|---|---|
@@ -95,10 +95,10 @@ class JuanAntonio:
 
 ---
 
-## 🌱 Aprendiendo · Currently learning
+##  Aprendiendo · Currently learning
 
 - 🎓 Máster en Desarrollo Web Full Stack con IA
-- 🐍 Django y aplicaciones completas
+- 🌱 Django y aplicaciones completas
 - 🤖 Agentes de IA y automatizaciones
 
 ---
