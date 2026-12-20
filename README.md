@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hola, soy Juan Antonio Barriga
+#  Hola, soy Juan Antonio Barriga
 
 ### Técnico de Desarrollo de aplicaciones Informáticas y SYS Admin Service Now. Desarrollador Web Full Stack · Python · Django · React · Automatización con IA
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🚀 Sobre mí
+##  Sobre mí
 
 
 Soy **Técnico en Desarrollo de Aplicaciones Informáticas** y **administrador de sistemas en ServiceNow**. Combino la administración de plataformas empresariales con el desarrollo web Full Stack, y me estoy formando en Python, Django y automatización con IA.
@@ -78,7 +78,7 @@ Aplicación en **Python** con **SQLAlchemy** y **MySQL** que gestiona productos,
 
 ---
 
-## 🤝 Cómo trabajo
+##  Cómo trabajo
 
 - ✅ **Comunicación clara:** te explico cada paso sin tecnicismos innecesarios
 - ✅ **Entregas por fases:** ves avances reales durante el proyecto
