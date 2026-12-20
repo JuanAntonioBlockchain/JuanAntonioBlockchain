@@ -1,105 +1,114 @@
 <div align="center">
 
-#  Hola, soy Juan Antonio Barriga
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Juan%20Antonio%20Barriga&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20ServiceNow%20SysAdmin&descSize=18&descAlignY=60" alt="Juan Antonio Barriga" />
 
-### Técnico de Desarrollo de aplicaciones Informáticas y SYS Admin Service Now. Desarrollador Web Full Stack · Python · Django · React · Automatización con IA
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=760&lines=Python+%C2%B7+Django+%C2%B7+React;ServiceNow+System+Administrator;Automatizaci%C3%B3n+con+IA+%C2%B7+AI+Automation;Disponible+para+proyectos+freelance+%C2%B7+Open+to+freelance+work" alt="Typing animation" />
 
-#  Hi, I'm Juan Antonio Barriga
-### IT Application Development Technician and ServiceNow SysAdmin
-### Full Stack Web Developer · Python · Django · React · AI Automation
+<br/>
 
-
-![Disponible](https://img.shields.io/badge/💼_Disponible_para_proyectos_freelance-2ea44f?style=for-the-badge)
-![Ubicación](https://img.shields.io/badge/📍_Madrid,_España-0078d4?style=for-the-badge)
-![Idioma](https://img.shields.io/badge/🌐_Español_·_English-e8590c?style=for-the-badge)
+![Disponible](https://img.shields.io/badge/💼_Disponible_/_Available_for_freelance-2ea44f?style=for-the-badge)
+![Ubicación](https://img.shields.io/badge/📍_Madrid_·_Toledo-0078d4?style=for-the-badge)
+![Idiomas](https://img.shields.io/badge/🌐_Español_·_English-e8590c?style=for-the-badge)
 
 </div>
 
 ---
 
-##  Sobre mí
+## 🧑‍💻 `whoami`
 
-I'm an **IT Application Development Technician** and a **ServiceNow system administrator**. I combine enterprise platform administration with Full Stack web development, and I'm currently training in Python, Django and AI automation.
+```python
+class JuanAntonio:
+    rol = "Técnico de Desarrollo de Aplicaciones Informáticas"
+    plataforma = "Administrador de sistemas ServiceNow"
+    especialidad = ["Full Stack", "Python", "Django", "React"]
+    superpoder = "Automatización con IA"
+    idiomas = ["Español", "English"]
+    disponible_para_freelance = True
 
-Soy **Técnico en Desarrollo de Aplicaciones Informáticas** y **administrador de sistemas en ServiceNow**. Combino la administración de plataformas empresariales con el desarrollo web Full Stack, y me estoy formando en Python, Django y automatización con IA.
+    def mision(self):
+        return "Convertir ideas en software que funciona"
+```
 
-Construyo proyectos con código ordenado (principios **SOLID**), bases de datos bien diseñadas y herramientas de **IA**. Busco proyectos freelance donde pueda aportar resultados claros.
+**ES:** Combino la administración de plataformas empresariales con el desarrollo web Full Stack. Construyo proyectos con código ordenado (principios **SOLID**), bases de datos bien diseñadas y herramientas de **IA** para trabajar más rápido y entregar mejor.
 
-Me estoy formando como **desarrollador Full Stack** con un enfoque práctico: construyo proyectos reales, con código ordenado (principios **SOLID**), bases de datos bien diseñadas y herramientas de **IA** para trabajar más rápido y entregar mejor.
-
-Busco proyectos freelance donde pueda aportar, aprender y entregar resultados claros.
-
----
-
-## 💼 ¿En qué puedo ayudarte?
-
-| Servicio | Qué incluye |
-|---|---|
-| 🌐 **Páginas web y landing pages** | Diseño responsive con HTML, CSS y JavaScript, pensadas para convertir visitas en clientes |
-| ⚙️ **Backend y APIs** | Aplicaciones con Python y Django, conectadas a bases de datos |
-| 🗄️ **Bases de datos** | Diseño y consultas en SQL, modelado con ORM (SQLAlchemy) |
-| 🤖 **Automatizaciones y agentes de IA** | Tareas repetitivas automatizadas, agentes y flujos con IA |
-| 🔎 **SEO básico** | Estructura y buenas prácticas para que tu web se pueda encontrar |
-| 🚢 **Despliegue** | Publicación de tu proyecto en línea |
+**EN:** I combine enterprise platform administration with Full Stack web development. I build projects with clean code (**SOLID** principles), well-designed databases and **AI** tools to work faster and deliver better.
 
 ---
 
-## 🛠️ Tecnologías
+## 💼 Servicios · Services
+
+| | Servicio / Service | Qué incluye / What you get |
+|---|---|---|
+| 🌐 | **Webs y landing pages**<br>Websites & landing pages | Diseño responsive con HTML, CSS y JavaScript<br>Responsive design with HTML, CSS and JavaScript |
+| ⚙️ | **Backend y APIs**<br>Backend & APIs | Aplicaciones con Python y Django<br>Python and Django applications |
+| 🗄️ | **Bases de datos**<br>Databases | SQL, MySQL y modelado con SQLAlchemy<br>SQL, MySQL and SQLAlchemy modeling |
+| 🤖 | **Automatización con IA**<br>AI automation | Agentes y flujos que ahorran tiempo<br>Agents and workflows that save time |
+| 🏢 | **ServiceNow** | Administración y mantenimiento de la plataforma<br>Platform administration and maintenance |
+| 🔎 | **SEO y despliegue**<br>SEO & deployment | Tu web publicada y lista para ser encontrada<br>Your site live and ready to be found |
+
+---
+
+## 🛠️ Stack
 
 <div align="center">
 
-![Python](https://skillicons.dev/icons?i=python,django,mysql,linux,bash,git,github&theme=dark)
-
-![Frontend](https://skillicons.dev/icons?i=html,css,js,react&theme=dark)
+<img src="https://skillicons.dev/icons?i=python,django,mysql,linux,bash,git,github,vscode&theme=dark" alt="Backend y herramientas" />
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend" />
 
 </div>
 
-**Programación y base:** Pseudocódigo · Python · SQL · Linux y la Terminal · Git y GitHub
-
-**Frontend:** HTML · CSS · JavaScript · ReactJS · Diseño con IA
-
-**Backend:** Django · SQLAlchemy · MySQL · Despliegue · SEO
-
-**Inteligencia artificial:** Google Antigravity · Automatizaciones y Agentes · Agentes CLI
-
-**Desarrollo profesional:** Metodologías ágiles · Preparación para el mundo laboral
+| Área / Area | Tecnologías / Technologies |
+|---|---|
+| **Base** | Pseudocódigo · Python · SQL · Linux y Terminal · Git y GitHub |
+| **Frontend** | HTML · CSS · JavaScript · ReactJS · Diseño con IA |
+| **Backend** | Django · SQLAlchemy · MySQL · Despliegue · SEO |
+| **IA / AI** | Google Antigravity · Automatizaciones y Agentes · Agentes CLI |
+| **Plataformas** | ServiceNow |
+| **Profesional** | Metodologías ágiles · Preparación laboral |
 
 ---
 
-## 📂 Proyecto destacado
+## 📂 Proyecto destacado · Featured project
 
 ### 🍽️ [Sistema de Facturación para Restaurante](https://github.com/JuanAntonioBlockchain/Repositorio-Factura-Restaurante-Python-Solid-ORM)
 
-Aplicación en **Python** con **SQLAlchemy** y **MySQL** que gestiona productos, pedidos, descuentos y facturas, y genera reportes en **PDF**. Código organizado según los principios **SOLID**.
+**ES:** Aplicación en Python con SQLAlchemy y MySQL que gestiona productos, pedidos, descuentos y facturas, y genera reportes en PDF. Código organizado según los principios SOLID.
+
+**EN:** Python application with SQLAlchemy and MySQL that manages products, orders, discounts and invoices, and generates PDF reports. Code organized following SOLID principles.
 
 `Python` `SQLAlchemy` `MySQL` `SOLID` `PDF`
 
 ---
 
-## 🌱 Ahora mismo estoy aprendiendo
+## 🌱 Aprendiendo · Currently learning
 
-- Máster en Desarrollo Web Full Stack con IA
-- Django y desarrollo de aplicaciones completas
-- Agentes de IA y automatizaciones
-
----
-
-##  Cómo trabajo
-
-- ✅ **Comunicación clara:** te explico cada paso sin tecnicismos innecesarios
-- ✅ **Entregas por fases:** ves avances reales durante el proyecto
-- ✅ **Código limpio y documentado:** fácil de mantener
-- ✅ **Compromiso con los plazos**
+- 🎓 Máster en Desarrollo Web Full Stack con IA
+- 🐍 Django y aplicaciones completas
+- 🤖 Agentes de IA y automatizaciones
 
 ---
 
-## 📫 Hablemos de tu proyecto
+## 🤝 Cómo trabajo · How I work
+
+- ✅ **Comunicación clara** · Clear communication
+- ✅ **Entregas por fases** · Delivery in phases
+- ✅ **Código limpio y documentado** · Clean, documented code
+- ✅ **Compromiso con los plazos** · Commitment to deadlines
+
+---
+
+## 📫 Hablemos · Let's talk
 
 <div align="center">
 
-[![Correo](https://img.shields.io/badge/📧_Escríbeme-D14836?style=for-the-badge)](mailto:gestorambientalnatural@gmail.com)
+[![Correo](https://img.shields.io/badge/📧_Escríbeme_/_Email_me-D14836?style=for-the-badge)](mailto:gestorambientalnatural@gmail.com)
+[![Web](https://img.shields.io/badge/🌿_gestorambientalnatural.com-2ea44f?style=for-the-badge)](https://gestorambientalnatural.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-antonio-barriga-rodr%C3%ADguez-91a380132/)
 
 *Cuéntame qué necesitas y te respondo con una propuesta.*
+*Tell me what you need and I'll get back to you with a proposal.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="" />
 
 </div>
