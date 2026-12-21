@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=B7E4C7&height=230&section=header&text=Juan%20Antonio%20Barriga%20Rodr%C3%ADguez&fontSize=44&fontColor=1B4332&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20ServiceNow%20SysAdmin&descSize=18&descAlignY=60" alt="Juan Antonio Barriga Rodríguez" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B7E4C7&height=230&section=header&text=Juan%20Antonio%20Barriga%20Rodr%C3%ADguez&fontSize=44&fontColor=1B4332&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Python%20Java&descSize=18&descAlignY=60" alt="Juan Antonio Barriga Rodríguez" />
 
 <a href="https://gestorambientalnatural.com/"><img src="https://raw.githubusercontent.com/JuanAntonioBlockchain/JuanAntonioBlockchain/main/logo-gestor.png" alt="Gestor Ambiental Natural" width="140" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=900&lines=Python+%C2%B7+Django+%C2%B7+React;ServiceNow+System+Administrator;Automatizaci%C3%B3n+con+IA+%C2%B7+AI+Automation;Disponible+para+freelance+%C2%B7+Open+to+freelance+work" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=900&lines=Python+%C2%B7+Django+%C2%B7+React;Automatizaci%C3%B3n+con+IA+%C2%B7+AI+Automation;Disponible+para+freelance+%C2%B7+Open+to+freelance+work" alt="Typing animation" />
 
 <br/>
 
